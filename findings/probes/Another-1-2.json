@@ -1,0 +1,212 @@
+{
+  "header": {
+    "saveHeaderVersion": 14,
+    "saveVersion": 58,
+    "buildVersion": 481836,
+    "mapName": "Persistent_Level",
+    "mapOptions": "?skiponboarding?ClientIdentity=2100000039376334653864613433386530346636616633373230626138623839353236340001000000012100000003bd9dc702694e42f6a378ee2c40c58b26000275d56d4a44468c6788543957cba3?FallbackAccountNames=00000000?PlayerInfoSnapshot=050000004570696300050000004e6f6e650001000000f1012100000003bd9dc702694e42f6a378ee2c40c58b26000275d56d4a44468c6788543957cba30b00000065746f746865706969340000000000",
+    "sessionName": "Another 1.2 Baby",
+    "playDurationSeconds": 74,
+    "saveDateTimeTicks": "639120636484200000",
+    "sessionVisibility": 0,
+    "saveName": "Another-1-2",
+    "saveDateTimeIso": "2026-04-17T23:00:48.420Z",
+    "editorObjectVersion": 40,
+    "modMetadataRaw": "",
+    "modFlags": 0,
+    "saveIdentifier": "Aldw80sR2lyFn_-i2GRF8w",
+    "isPartitionedWorld": 1,
+    "saveDataHash": "acd2ab9e84e2abd11e2015bb4e3f2e12",
+    "isCreativeModeEnabled": 1
+  },
+  "probes": [
+    {
+      "id": "4a-production",
+      "status": "found",
+      "paths": [
+        "SaveEntity.typePath",
+        "SaveEntity.instanceName",
+        "SaveEntity.transform.translation",
+        "properties.mCurrentRecipe",
+        "properties.mInventoryPotential",
+        "properties.mCurrentProductionBoost"
+      ],
+      "counts": {
+        "Build_MinerMk2_C": 1,
+        "Build_ConveyorBeltMk4_C": 2,
+        "Build_ConveyorPole_C": 2
+      }
+    },
+    {
+      "id": "4b-stable-ids",
+      "status": "found",
+      "paths": [
+        "SaveEntity.instanceName"
+      ],
+      "example": "Persistent_Level:PersistentLevel.Build_MinerMk2_C_2147470412"
+    },
+    {
+      "id": "4c-connections",
+      "status": "found",
+      "paths": [
+        "properties.mConnectedComponent",
+        "ConveyorAny0",
+        "ConveyorAny1",
+        "Input0",
+        "Output0"
+      ],
+      "counts": {
+        "connectionObjects": 12,
+        "withMConnected": 4
+      }
+    },
+    {
+      "id": "4d-lightweight",
+      "status": "found",
+      "paths": [
+        "typePath *LightweightBuildableSubsystem*",
+        "specialProperties"
+      ],
+      "example": {
+        "typePath": "/Script/FactoryGame.FGLightweightBuildableSubsystem",
+        "instanceName": "Persistent_Level:PersistentLevel.LightweightBuildableSubsystem",
+        "specialKeys": [
+          "type",
+          "buildables",
+          "currentLightweightVersion"
+        ]
+      },
+      "counts": {
+        "subsystemObjects": 1
+      }
+    },
+    {
+      "id": "4e-trains",
+      "status": "partial",
+      "paths": [],
+      "example": {
+        "typePath": "/Game/FactoryGame/-Shared/Blueprint/BP_RailroadSubsystem.BP_RailroadSubsystem_C",
+        "sampleProps": []
+      },
+      "counts": {
+        "trainRelated": 1
+      }
+    },
+    {
+      "id": "4f-drones-trucks",
+      "status": "absent_from_sample",
+      "paths": [
+        "properties.mAssignedVehicle",
+        "properties.mTargetStation",
+        "properties.mQueue"
+      ],
+      "counts": {
+        "vehicleRelated": 0
+      }
+    },
+    {
+      "id": "4g-resource-nodes",
+      "status": "found",
+      "paths": [
+        "properties.mExtractableResource",
+        "properties.mResourceNode",
+        "properties.mPurity"
+      ],
+      "example": {
+        "instanceName": "Persistent_Level:PersistentLevel.Build_MinerMk2_C_2147470412",
+        "mExtractableResource": {
+          "type": "ObjectProperty",
+          "pathName": "Persistent_Level:PersistentLevel.BP_ResourceNode207"
+        }
+      },
+      "counts": {
+        "extractors": 2
+      }
+    },
+    {
+      "id": "4h-map-markers",
+      "status": "found",
+      "paths": [
+        "typePath *MapMarker*",
+        "properties.mMarkerTitle",
+        "properties.mLocation"
+      ],
+      "example": {
+        "typePath": "/Game/FactoryGame/Schematics/Progression/BP_SchematicManager.BP_SchematicManager_C",
+        "instanceName": "Persistent_Level:PersistentLevel.SchematicManager",
+        "props": [
+          "mPurchasedSchematics",
+          "mShipLandTimeStampSave"
+        ]
+      },
+      "counts": {
+        "markers": 3
+      }
+    },
+    {
+      "id": "4i-reference-join",
+      "status": "found",
+      "paths": [
+        "SaveEntity.typePath",
+        "properties.mCurrentRecipe.value.pathName"
+      ],
+      "example": {
+        "shortNameCount": 73,
+        "sample": [
+          "BP_BerryBush_C",
+          "BP_BlueprintSusbystem_C",
+          "BP_BuildGun_C",
+          "BP_BuildableSubsystem_C",
+          "BP_CircuitSubsystem_C",
+          "BP_CrashSiteDebris_C",
+          "BP_CreatureSpawner_C",
+          "BP_Crystal_C"
+        ]
+      }
+    }
+  ],
+  "example": {
+    "4b-stable-ids": "Persistent_Level:PersistentLevel.Build_MinerMk2_C_2147470412",
+    "4d-lightweight": {
+      "typePath": "/Script/FactoryGame.FGLightweightBuildableSubsystem",
+      "instanceName": "Persistent_Level:PersistentLevel.LightweightBuildableSubsystem",
+      "specialKeys": [
+        "type",
+        "buildables",
+        "currentLightweightVersion"
+      ]
+    },
+    "4e-trains": {
+      "typePath": "/Game/FactoryGame/-Shared/Blueprint/BP_RailroadSubsystem.BP_RailroadSubsystem_C",
+      "sampleProps": []
+    },
+    "4g-resource-nodes": {
+      "instanceName": "Persistent_Level:PersistentLevel.Build_MinerMk2_C_2147470412",
+      "mExtractableResource": {
+        "type": "ObjectProperty",
+        "pathName": "Persistent_Level:PersistentLevel.BP_ResourceNode207"
+      }
+    },
+    "4h-map-markers": {
+      "typePath": "/Game/FactoryGame/Schematics/Progression/BP_SchematicManager.BP_SchematicManager_C",
+      "instanceName": "Persistent_Level:PersistentLevel.SchematicManager",
+      "props": [
+        "mPurchasedSchematics",
+        "mShipLandTimeStampSave"
+      ]
+    },
+    "4i-reference-join": {
+      "shortNameCount": 73,
+      "sample": [
+        "BP_BerryBush_C",
+        "BP_BlueprintSusbystem_C",
+        "BP_BuildGun_C",
+        "BP_BuildableSubsystem_C",
+        "BP_CircuitSubsystem_C",
+        "BP_CrashSiteDebris_C",
+        "BP_CreatureSpawner_C",
+        "BP_Crystal_C"
+      ]
+    }
+  }
+}

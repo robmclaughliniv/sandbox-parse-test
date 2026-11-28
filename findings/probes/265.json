@@ -1,0 +1,419 @@
+{
+  "header": {
+    "saveHeaderVersion": 13,
+    "saveVersion": 46,
+    "buildVersion": 378208,
+    "mapName": "Persistent_Level",
+    "mapOptions": "?Name=Player?Visibility=SV_FriendsOnly?ClientIdentity=2100000039376334653864613433386530346636616633373230626138623839353236340001000000012100000003bd9dc702694e42f6a378ee2c40c58b26000275d56d4a44468c6788543957cba3?SessionDefinition=SessionDef_SinglePlayer",
+    "sessionName": "Frodo Beutlin's Journey",
+    "playDurationSeconds": 977545,
+    "saveDateTimeTicks": "638668677586150000",
+    "sessionVisibility": 224,
+    "saveDateTimeIso": "2024-11-10T20:35:58.615Z",
+    "editorObjectVersion": 40,
+    "modMetadataRaw": "{\"Version\":1,\"Mods\":[{\"Reference\":\"AdvancedLogistics\",\"Name\":\"Advanced Logistics\",\"Version\":\"0.3.10\"},{\"Reference\":\"Blocks\",\"Name\":\"Blocks\",\"Version\":\"3.0.8\"},{\"Reference\":\"KBlueprintDesignPlus\",\"Name\":\"Blueprint Designer Plus\",\"Version\":\"3.0.0\"},{\"Reference\":\"CBuildings\",\"Name\":\"CBuildings\",\"Version\":\"1.0.8\"},{\"Reference\":\"ContainerScreen\",\"Name\":\"ContainerScreen\",\"Version\":\"1.0.23\"},{\"Reference\":\"DiscoTrain\",\"Name\":\"DiscoTrain\",\"Version\":\"1.1.0\"},{\"Reference\":\"DoorsAnywhere\",\"Name\":\"DoorsAnywhere\",\"Version\":\"1.0.6\"},{\"Reference\":\"DoubleJump\",\"Name\":\"Double Jump\",\"Version\":\"1.1.4\"},{\"Reference\":\"FicsItCam\",\"Name\":\"FicsIt-Cam\",\"Version\":\"0.3.9\"},{\"Reference\":\"GlassFluidTank\",\"Name\":\"GlassFluidTank\",\"Version\":\"1.0.5\"},{\"Reference\":\"InventorySpace2\",\"Name\":\"InventorySpace2\",\"Version\":\"2.0.8\"},{\"Reference\":\"JustSink\",\"Name\":\"JustSink\",\"Version\":\"1.0.9\"},{\"Reference\":\"LinearMotion\",\"Name\":\"Linear Motion\",\"Version\":\"2.0.34\"},{\"Reference\":\"MarcioCommonLibs\",\"Name\":\"MarcioCommonLibs\",\"Version\":\"1.3.5\"},{\"Reference\":\"MoreBeams\",\"Name\":\"MoreBeams\",\"Version\":\"1.0.14\"},{\"Reference\":\"MoreDecorations\",\"Name\":\"MoreDecorations\",\"Version\":\"1.0.13\"},{\"Reference\":\"MoreMilestones_2\",\"Name\":\"MoreMilestones_2\",\"Version\":\"2.0.6\"},{\"Reference\":\"People\",\"Name\":\"People\",\"Version\":\"1.0.7\"},{\"Reference\":\"RoadSplineTool\",\"Name\":\"RoadSplineTool\",\"Version\":\"1.0.13\"},{\"Reference\":\"ShowSplinePath\",\"Name\":\"ShowSplinePath\",\"Version\":\"1.1.5\"},{\"Reference\":\"conveyorbeltmod\",\"Name\":\"simple conveyor\",\"Version\":\"2.0.1\"},{\"Reference\":\"SS_Mod\",\"Name\":\"Structural Solutions\",\"Version\":\"1.1.38\"},{\"Reference\":\"UpsideDownFoundations\",\"Name\":\"UpsideDownFoundations\",\"Version\":\"1.0.14\"},{\"Reference\":\"VehiclesVariety\",\"Name\":\"VehiclesVariety\",\"Version\":\"1.0.3\"},{\"Reference\":\"WallConveyorSupports\",\"Name\":\"Wall Conveyor Supports\",\"Version\":\"1.3.2\"},{\"Reference\":\"WallPipeSupports\",\"Name\":\"Wall Pipe Supports\",\"Version\":\"2.3.2\"},{\"Reference\":\"WallHoleConveyor\",\"Name\":\"WallHoleConveyor\",\"Version\":\"2.0.10\"}],\"FullMapName\":\"/Game/FactoryGame/Map/GameLevel01/Persistent_Level.Persistent_Level\"}",
+    "modFlags": 1,
+    "saveIdentifier": "A2TE7rA9hkW0vX75gO-vLw",
+    "isPartitionedWorld": 1,
+    "saveDataHash": "11da10295c8163559c65db209d51c229",
+    "isCreativeModeEnabled": 1
+  },
+  "probes": [
+    {
+      "id": "4a-production",
+      "status": "found",
+      "paths": [
+        "SaveEntity.typePath",
+        "SaveEntity.instanceName",
+        "SaveEntity.transform.translation",
+        "properties.mCurrentRecipe",
+        "properties.mInventoryPotential",
+        "properties.mCurrentProductionBoost"
+      ],
+      "example": {
+        "typePath": "/Game/FactoryGame/Buildable/Factory/ManufacturerMk1/Build_ManufacturerMk1.Build_ManufacturerMk1_C",
+        "instanceName": "Persistent_Level:PersistentLevel.Build_ManufacturerMk1_C_2147435846",
+        "position": {
+          "x": -63641.765625,
+          "y": 272731.3125,
+          "z": 301.953369140625
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0.7071065306663513,
+          "w": 0.7071070671081543
+        },
+        "mCurrentRecipe": {
+          "type": "ObjectProperty",
+          "pathName": "/Game/FactoryGame/Recipes/Manufacturer/Recipe_ModularFrameHeavy.Recipe_ModularFrameHeavy_C"
+        },
+        "mInventoryPotential": {
+          "type": "ObjectProperty",
+          "pathName": "Persistent_Level:PersistentLevel.Build_ManufacturerMk1_C_2147435846.InventoryPotential"
+        }
+      },
+      "counts": {
+        "Build_PipelineFlowIndicator_C": 1550,
+        "Build_PipelineMK2_C": 1410,
+        "Build_Pipeline_C": 565,
+        "Build_ConveyorBeltMk5_C": 4745,
+        "Build_RailroadTrack_C": 918,
+        "Build_Workshop_C": 41,
+        "Build_ManufacturerMk1_C": 29,
+        "Build_WorkBench_C": 12,
+        "Build_WorkBenchIntegrated_C": 1,
+        "Build_ConveyorAttachmentMerger_C": 1267,
+        "Build_HyperTubeWallSupport_C": 53,
+        "Build_PipelineSupportWall_C": 12,
+        "Build_LookoutTower_C": 2,
+        "Build_CeilingLight_C": 5,
+        "Build_HubTerminal_C": 1,
+        "Build_PowerLine_C": 4303,
+        "Build_Mam_C": 3,
+        "Build_FoundationPassthrough_Lift_C": 63,
+        "Build_ConveyorPole_C": 415,
+        "Build_PowerPoleMk1_C": 1522,
+        "Build_PowerPoleMk2_C": 293,
+        "Build_Blender_C": 17,
+        "Build_PowerPoleMk3_C": 59,
+        "Build_RailroadTrackIntegrated_C": 26,
+        "Build_RailroadBlockSignal_C": 88,
+        "Build_PowerPoleWall_C": 566,
+        "Build_PipeHyper_C": 184,
+        "Build_RailroadSwitchControl_C": 63,
+        "Build_ConveyorPoleStackable_C": 1442,
+        "Build_PowerPoleWallDouble_Mk2_C": 12,
+        "Build_ConstructorMk1_C": 556,
+        "Build_SmelterMk1_C": 259,
+        "Build_FoundryMk1_C": 61,
+        "Build_AssemblerMk1_C": 170,
+        "Build_OilRefinery_C": 126,
+        "Build_Packager_C": 25,
+        "Build_DroneStation_C": 16,
+        "Build_PipeStorageTank_C": 4,
+        "Build_IndustrialTank_C": 8,
+        "Build_PowerStorageMk1_C": 14,
+        "Build_RadarTower_C": 3,
+        "Build_HyperPoleStackable_C": 127,
+        "Build_ResourceSink_C": 13,
+        "Build_ResourceSinkShop_C": 4,
+        "Build_PipeSupportStackable_C": 932,
+        "Build_SpaceElevator_C": 1,
+        "Build_StorageContainerMk1_C": 242,
+        "Build_StorageIntegrated_C": 1,
+        "Build_StorageContainerMk2_C": 31,
+        "Build_StoragePlayer_C": 3,
+        "Build_TradingPost_C": 1,
+        "Build_ConveyorBeltMk3_C": 107,
+        "Build_ConveyorAttachmentSplitter_C": 1416,
+        "Build_PipelineSupportWallHole_C": 2,
+        "Build_MinerMk3_C": 43,
+        "Build_ConveyorLiftMk5_C": 323,
+        "Build_StreetLight_C": 92,
+        "Build_PipelineSupport_C": 88,
+        "Build_PipelinePumpMk2_C": 64,
+        "Build_PowerPoleWallDouble_C": 6,
+        "Build_ConveyorAttachmentSplitterSmart_C": 43,
+        "Build_Valve_C": 38,
+        "Build_SignPole_C": 8,
+        "Build_ConveyorBeltMk1_C": 1509,
+        "Build_ConveyorLiftMk1_C": 4,
+        "Build_PipeHyperStart_C": 17,
+        "Build_HyperTubeWallHole_C": 4,
+        "Build_PipeHyperSupport_C": 25,
+        "Build_PipelineJunction_Cross_C": 421,
+        "Build_StandaloneWidgetSign_Huge_C": 6,
+        "Build_StandaloneWidgetSign_Large_C": 1,
+        "Build_StandaloneWidgetSign_Medium_C": 2,
+        "Build_PowerPoleWall_Mk2_C": 30,
+        "Build_MinerMk2_C": 14,
+        "Build_OilPump_C": 4,
+        "Build_GeneratorBiomass_C": 4,
+        "Build_GeneratorIntegratedBiomass_C": 2,
+        "Build_GeneratorCoal_C": 36,
+        "Build_GeneratorFuel_C": 24,
+        "Build_PipelinePump_C": 38,
+        "Build_TrainStation_C": 14,
+        "Build_TrainDockingStation_C": 9,
+        "Build_TrainPlatformEmpty_C": 1,
+        "Build_ConveyorBeltMk4_C": 326,
+        "Build_ConveyorBeltMk2_C": 102,
+        "Build_ConveyorLiftMk4_C": 6,
+        "Build_ConveyorLiftMk2_C": 5,
+        "Build_ConveyorLiftMk3_C": 2,
+        "Build_WaterPump_C": 68,
+        "Build_GeneratorNuclear_C": 13,
+        "Build_StandaloneWidgetSign_Small_C": 6,
+        "Build_FrackingSmasher_C": 2,
+        "Build_FrackingExtractor_C": 17,
+        "Build_FloodlightWall_C": 1,
+        "Build_LightsControlPanel_C": 2,
+        "Build_HadronCollider_C": 2,
+        "Build_FloodlightPole_C": 3,
+        "Build_BlueprintDesigner_C": 1,
+        "Build_StorageBlueprint_C": 3,
+        "Build_TreeGiftProducer_C": 17,
+        "Build_ConveyorPoleWall_C": 3,
+        "Build_ConveyorCeilingAttachment_C": 33,
+        "Build_FoundationPassthrough_Hypertube_C": 2,
+        "Build_TruckStation_C": 1,
+        "Build_MinerMk1_C": 1,
+        "Build_TrainDockingStationLiquid_C": 2,
+        "Build_FoundationPassthrough_Pipe_C": 2,
+        "Build_StandaloneWidgetSign_SmallVeryWide_C": 30
+      }
+    },
+    {
+      "id": "4b-stable-ids",
+      "status": "found",
+      "paths": [
+        "SaveEntity.instanceName"
+      ],
+      "example": "Persistent_Level:PersistentLevel.Build_PipelineFlowIndicator_C_2147191798"
+    },
+    {
+      "id": "4c-connections",
+      "status": "found",
+      "paths": [
+        "properties.mConnectedComponent",
+        "ConveyorAny0",
+        "ConveyorAny1",
+        "Input0",
+        "Output0"
+      ],
+      "counts": {
+        "connectionObjects": 63942,
+        "withMConnected": 33458
+      }
+    },
+    {
+      "id": "4d-lightweight",
+      "status": "found",
+      "paths": [
+        "typePath *LightweightBuildableSubsystem*",
+        "specialProperties"
+      ],
+      "example": {
+        "typePath": "/Script/FactoryGame.FGLightweightBuildableSubsystem",
+        "instanceName": "Persistent_Level:PersistentLevel.LightweightBuildableSubsystem",
+        "specialKeys": [
+          "type",
+          "buildables",
+          "currentLightweightVersion"
+        ]
+      },
+      "counts": {
+        "subsystemObjects": 1
+      }
+    },
+    {
+      "id": "4e-trains",
+      "status": "partial",
+      "paths": [
+        "properties.mStops",
+        "properties.TimeTable",
+        "properties.mTimeSinceStartStopProducing",
+        "properties.mIsInLoadMode",
+        "properties.mTimeSinceLastLoadTransferUpdate",
+        "properties.mTimeSinceLastUnloadTransferUpdate",
+        "properties.mSmoothedUnloadRate",
+        "properties.mSmoothedLoadRate",
+        "properties.mCurrentStop"
+      ],
+      "example": {
+        "typePath": "/Game/FactoryGame/-Shared/Blueprint/BP_RailroadSubsystem.BP_RailroadSubsystem_C",
+        "sampleProps": [
+          "mTrainStationIdentifiers",
+          "mTrains"
+        ]
+      },
+      "counts": {
+        "trainRelated": 3105
+      }
+    },
+    {
+      "id": "4f-drones-trucks",
+      "status": "partial",
+      "paths": [
+        "properties.mAssignedVehicle",
+        "properties.mTargetStation",
+        "properties.mQueue"
+      ],
+      "example": {
+        "typePath": "/Script/FactoryGame.FGDroneStationInfo",
+        "instanceName": "Persistent_Level:PersistentLevel.FGDroneStationInfo_2146735672",
+        "props": [
+          "mStation",
+          "mPairedStation"
+        ]
+      },
+      "counts": {
+        "vehicleRelated": 46
+      }
+    },
+    {
+      "id": "4g-resource-nodes",
+      "status": "found",
+      "paths": [
+        "properties.mExtractableResource",
+        "properties.mResourceNode",
+        "properties.mPurity"
+      ],
+      "example": {
+        "instanceName": "Persistent_Level:PersistentLevel.Build_MinerMk3_C_2147196908",
+        "mExtractableResource": {
+          "type": "ObjectProperty",
+          "pathName": "Persistent_Level:PersistentLevel.BP_ResourceNode507"
+        }
+      },
+      "counts": {
+        "extractors": 76
+      }
+    },
+    {
+      "id": "4h-map-markers",
+      "status": "found",
+      "paths": [
+        "typePath *MapMarker*",
+        "properties.mMarkerTitle",
+        "properties.mLocation"
+      ],
+      "example": {
+        "typePath": "/Game/FactoryGame/Schematics/Progression/BP_SchematicManager.BP_SchematicManager_C",
+        "instanceName": "Persistent_Level:PersistentLevel.schematicManager",
+        "props": [
+          "mAvailableSchematics",
+          "mPurchasedSchematics",
+          "mShipLandTimeStampSave"
+        ]
+      },
+      "counts": {
+        "markers": 5
+      }
+    },
+    {
+      "id": "4i-reference-join",
+      "status": "found",
+      "paths": [
+        "SaveEntity.typePath",
+        "properties.mCurrentRecipe.value.pathName"
+      ],
+      "example": {
+        "shortNameCount": 322,
+        "sample": [
+          "BP_AlphaHogParts_C",
+          "BP_AlphaSpitterParts_C",
+          "BP_BerryBush_C",
+          "BP_BlueprintDesignerMk5_C",
+          "BP_BlueprintSusbystem_C",
+          "BP_BoomBoxPlayer_C",
+          "BP_BuildGun_C",
+          "BP_BuildableSubsystem_C"
+        ]
+      }
+    },
+    {
+      "id": "4a-shards-inventory",
+      "status": "partial",
+      "paths": [
+        "properties.mInventoryPotential → inventory.properties.mInventoryStacks"
+      ],
+      "example": {
+        "inventory": "Persistent_Level:PersistentLevel.Build_ManufacturerMk1_C_2147435846.InventoryPotential",
+        "stackKeys": [
+          "mInventoryStacks",
+          "mArbitrarySlotSizes",
+          "mAllowedItemDescriptors"
+        ]
+      }
+    }
+  ],
+  "example": {
+    "4a-production": {
+      "typePath": "/Game/FactoryGame/Buildable/Factory/ManufacturerMk1/Build_ManufacturerMk1.Build_ManufacturerMk1_C",
+      "instanceName": "Persistent_Level:PersistentLevel.Build_ManufacturerMk1_C_2147435846",
+      "position": {
+        "x": -63641.765625,
+        "y": 272731.3125,
+        "z": 301.953369140625
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0.7071065306663513,
+        "w": 0.7071070671081543
+      },
+      "mCurrentRecipe": {
+        "type": "ObjectProperty",
+        "pathName": "/Game/FactoryGame/Recipes/Manufacturer/Recipe_ModularFrameHeavy.Recipe_ModularFrameHeavy_C"
+      },
+      "mInventoryPotential": {
+        "type": "ObjectProperty",
+        "pathName": "Persistent_Level:PersistentLevel.Build_ManufacturerMk1_C_2147435846.InventoryPotential"
+      }
+    },
+    "4b-stable-ids": "Persistent_Level:PersistentLevel.Build_PipelineFlowIndicator_C_2147191798",
+    "4d-lightweight": {
+      "typePath": "/Script/FactoryGame.FGLightweightBuildableSubsystem",
+      "instanceName": "Persistent_Level:PersistentLevel.LightweightBuildableSubsystem",
+      "specialKeys": [
+        "type",
+        "buildables",
+        "currentLightweightVersion"
+      ]
+    },
+    "4e-trains": {
+      "typePath": "/Game/FactoryGame/-Shared/Blueprint/BP_RailroadSubsystem.BP_RailroadSubsystem_C",
+      "sampleProps": [
+        "mTrainStationIdentifiers",
+        "mTrains"
+      ]
+    },
+    "4f-drones-trucks": {
+      "typePath": "/Script/FactoryGame.FGDroneStationInfo",
+      "instanceName": "Persistent_Level:PersistentLevel.FGDroneStationInfo_2146735672",
+      "props": [
+        "mStation",
+        "mPairedStation"
+      ]
+    },
+    "4g-resource-nodes": {
+      "instanceName": "Persistent_Level:PersistentLevel.Build_MinerMk3_C_2147196908",
+      "mExtractableResource": {
+        "type": "ObjectProperty",
+        "pathName": "Persistent_Level:PersistentLevel.BP_ResourceNode507"
+      }
+    },
+    "4h-map-markers": {
+      "typePath": "/Game/FactoryGame/Schematics/Progression/BP_SchematicManager.BP_SchematicManager_C",
+      "instanceName": "Persistent_Level:PersistentLevel.schematicManager",
+      "props": [
+        "mAvailableSchematics",
+        "mPurchasedSchematics",
+        "mShipLandTimeStampSave"
+      ]
+    },
+    "4i-reference-join": {
+      "shortNameCount": 322,
+      "sample": [
+        "BP_AlphaHogParts_C",
+        "BP_AlphaSpitterParts_C",
+        "BP_BerryBush_C",
+        "BP_BlueprintDesignerMk5_C",
+        "BP_BlueprintSusbystem_C",
+        "BP_BoomBoxPlayer_C",
+        "BP_BuildGun_C",
+        "BP_BuildableSubsystem_C"
+      ]
+    },
+    "4a-shards-inventory": {
+      "inventory": "Persistent_Level:PersistentLevel.Build_ManufacturerMk1_C_2147435846.InventoryPotential",
+      "stackKeys": [
+        "mInventoryStacks",
+        "mArbitrarySlotSizes",
+        "mAllowedItemDescriptors"
+      ]
+    }
+  }
+}

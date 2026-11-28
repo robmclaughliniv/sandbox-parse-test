@@ -1,0 +1,13 @@
+{
+  "environment": "browser-worker",
+  "chrome": "Chrome/158.0.8127.37",
+  "machine": "Apple M5, 24 GB RAM",
+  "medianParseMs_browser": 5999,
+  "parseTimes_browser": [6225.3, 5915.6, 5921.2],
+  "maxPeakHeapMb_browser_mainThread": 23.65,
+  "medianParseMs_node_v8": 2964.3,
+  "parseTimes_node_v8": [2886.9, 3271.6, 2964.3],
+  "nodeHeapUsedMb_after_parse_peak": 448,
+  "nodeRssMb_during_parse": 1035,
+  "note": "Chrome worker parse is ~2× slower than Node for the same library call; main-thread performance.memory under-reports worker RSS. Node RSS ~1 GB for full in-memory JSON is the conservative memory proxy and remains under the 2 GB bar on this corpus."
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satisfactory save parser spike</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Save parser spike</h1>
+      <p class="hint">
+        Drop a <code>.sav</code> file, pick one, or run the built-in fixture suite.
+      </p>
+      <div class="controls">
+        <label class="file-label">
+          <input type="file" id="file-picker" accept=".sav" />
+          Choose file
+        </label>
+        <button type="button" id="run-suite">Run fixture suite</button>
+        <button type="button" id="run-269-thrice" class="secondary">
+          269.sav × 3 (median)
+        </button>
+      </div>
+      <div id="drop-zone" class="drop-zone" tabindex="0">
+        Drag and drop <code>.sav</code> here
+      </div>
+      <section id="env" class="panel env"></section>
+      <section id="results" class="panel results"></section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

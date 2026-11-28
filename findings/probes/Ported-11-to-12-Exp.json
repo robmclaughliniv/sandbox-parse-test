@@ -1,0 +1,239 @@
+{
+  "header": {
+    "saveHeaderVersion": 14,
+    "saveVersion": 58,
+    "buildVersion": 481836,
+    "mapName": "Persistent_Level",
+    "mapOptions": "?skiponboarding?ClientIdentity=2100000039376334653864613433386530346636616633373230626138623839353236340001000000012100000003bd9dc702694e42f6a378ee2c40c58b26000275d56d4a44468c6788543957cba3?FallbackAccountNames=00000000?PlayerInfoSnapshot=050000004570696300050000004e6f6e650001000000f1012100000003bd9dc702694e42f6a378ee2c40c58b26000275d56d4a44468c6788543957cba30b00000065746f746865706969340000000000",
+    "sessionName": "Modding Testing",
+    "playDurationSeconds": 24564,
+    "saveDateTimeTicks": "639113505315850000",
+    "sessionVisibility": 0,
+    "saveName": "Ported-11-to-12-Exp",
+    "saveDateTimeIso": "2026-04-09T16:55:31.585Z",
+    "editorObjectVersion": 40,
+    "modMetadataRaw": "{\"Version\":1,\"Mods\":[{\"Reference\":\"AdvancedLogistics\",\"Name\":\"Advanced Logistics\",\"Version\":\"0.3.12\"},{\"Reference\":\"AutoLink\",\"Name\":\"AutoLink\",\"Version\":\"0.10.1\"},{\"Reference\":\"FicsitWiremod\",\"Name\":\"Circuitry - Logic Gates and More\",\"Version\":\"14.1.2\"},{\"Reference\":\"ContainerWithScreen\",\"Name\":\"ContainerWithScreen\",\"Version\":\"1.0.3\"},{\"Reference\":\"CurveBuilder\",\"Name\":\"CurveBuilder\",\"Version\":\"1.1.2\"},{\"Reference\":\"DecorPlus\",\"Name\":\"Decor +\",\"Version\":\"1.4.4\"},{\"Reference\":\"Decoration\",\"Name\":\"Decoration\",\"Version\":\"3.0.12\"},{\"Reference\":\"DI_Common\",\"Name\":\"DI_Common\",\"Version\":\"3.10.2\"},{\"Reference\":\"DI_FunctionsLibrary\",\"Name\":\"DI_FunctionsLibrary\",\"Version\":\"3.10.1\"},{\"Reference\":\"DI_More_Lights\",\"Name\":\"DI_More_Lights\",\"Version\":\"3.10.2\"},{\"Reference\":\"DiscoTrain\",\"Name\":\"DiscoTrain\",\"Version\":\"1.1.3\"},{\"Reference\":\"DoggoTransportation\",\"Name\":\"Doggo Transportation\",\"Version\":\"1.1.10\"},{\"Reference\":\"DynamicTrainRoutes\",\"Name\":\"Dynamic Train Routes\",\"Version\":\"1.2.2\"},{\"Reference\":\"ExtraFinishes\",\"Name\":\"Extra Finishes\",\"Version\":\"2.1.1\"},{\"Reference\":\"FicsitFarming\",\"Name\":\"Ficsit Farming\",\"Version\":\"4.2.34\"},{\"Reference\":\"FicsItNetworks\",\"Name\":\"FicsIt-Networks\",\"Version\":\"1.2.0\"},{\"Reference\":\"FixTrainStationMapLocation\",\"Name\":\"FixTrainStationMapLocation\",\"Version\":\"1.0.0\"},{\"Reference\":\"FoundationMaterialsPlus\",\"Name\":\"Foundations +\",\"Version\":\"1.2.0\"},{\"Reference\":\"GatewaysExtension\",\"Name\":\"GatewaysExtension\",\"Version\":\"2.7.0\"},{\"Reference\":\"ImageScreens\",\"Name\":\"ImageScreens\",\"Version\":\"1.1.0\"},{\"Reference\":\"InfiniteNudge\",\"Name\":\"Infinite Nudge\",\"Version\":\"2.5.10\"},{\"Reference\":\"InfiniteZoop\",\"Name\":\"Infinite Zoop\",\"Version\":\"1.9.11\"},{\"Reference\":\"InventorySpace2\",\"Name\":\"InventorySpace2\",\"Version\":\"2.0.10\"},{\"Reference\":\"InventorySpace3\",\"Name\":\"InventorySpace3\",\"Version\":\"1.0.11\"},{\"Reference\":\"JeanMichelCommonlib\",\"Name\":\"JeanMichelCommonlib\",\"Version\":\"2.0.0\"},{\"Reference\":\"JustSink\",\"Name\":\"JustSink\",\"Version\":\"1.0.10\"},{\"Reference\":\"LightsPlus\",\"Name\":\"Lights +\",\"Version\":\"1.2.2\"},{\"Reference\":\"LinearMotion\",\"Name\":\"Linear Motion\",\"Version\":\"2.0.35\"},{\"Reference\":\"LocomotiveBUnits\",\"Name\":\"LocomotiveBUnits\",\"Version\":\"1.0.0\"},{\"Reference\":\"Megaprinters\",\"Name\":\"Megaprinters\",\"Version\":\"1.2.0\"},{\"Reference\":\"ModularUI\",\"Name\":\"Modular UI\",\"Version\":\"2.1.36\"},{\"Reference\":\"MoreDecorations\",\"Name\":\"MoreDecorations\",\"Version\":\"1.0.14\"},{\"Reference\":\"MoreMilestones_2\",\"Name\":\"MoreMilestones_2\",\"Version\":\"2.0.6\"},{\"Reference\":\"MuppetMaterialLibrary\",\"Name\":\"Muppet Mods Material Library\",\"Version\":\"1.0.1\"},{\"Reference\":\"NgonFoundations\",\"Name\":\"N-gon Foundations\",\"Version\":\"2.0.4\"},{\"Reference\":\"People\",\"Name\":\"People\",\"Version\":\"1.0.8\"},{\"Reference\":\"ProgressiveBlueprinter\",\"Name\":\"ProgressiveBlueprinter\",\"Version\":\"1.4.0\"},{\"Reference\":\"BlueprintHighlighted\",\"Name\":\"Quick Blueprint\",\"Version\":\"1.3.0\"},{\"Reference\":\"RefinedPower\",\"Name\":\"Refined Power\",\"Version\":\"4.0.44\"},{\"Reference\":\"RefinedRDApi\",\"Name\":\"Refined R&D Api\",\"Version\":\"1.0.7\"},{\"Reference\":\"RefinedRDLib\",\"Name\":\"Refined R&D Lib\",\"Version\":\"1.1.38\"},{\"Reference\":\"RoadSplineTool\",\"Name\":\"RoadSplineTool\",\"Version\":\"1.0.19\"},{\"Reference\":\"DirectToSplitter\",\"Name\":\"SnapOn\",\"Version\":\"1.2.18\"},{\"Reference\":\"SpiralStairs\",\"Name\":\"SpiralStairs\",\"Version\":\"2.0.6\"},{\"Reference\":\"SS_Mod\",\"Name\":\"Structural Solutions\",\"Version\":\"1.1.44\"},{\"Reference\":\"TransitStationMod\",\"Name\":\"Transit Station Mod\",\"Version\":\"1.1.0\"}],\"FullMapName\":\"/Game/FactoryGame/Map/GameLevel01/Persistent_Level.Persistent_Level\"}",
+    "modFlags": 1,
+    "saveIdentifier": "Pt_1pk1EXat6byuiXWrlaQ",
+    "isPartitionedWorld": 1,
+    "saveDataHash": "b42f28460d6d0b9253b2064efe25cd55",
+    "isCreativeModeEnabled": 1
+  },
+  "probes": [
+    {
+      "id": "4a-production",
+      "status": "found",
+      "paths": [
+        "SaveEntity.typePath",
+        "SaveEntity.instanceName",
+        "SaveEntity.transform.translation",
+        "properties.mCurrentRecipe",
+        "properties.mInventoryPotential",
+        "properties.mCurrentProductionBoost"
+      ],
+      "counts": {
+        "Build_TradingPost_C": 1,
+        "Build_GeneratorIntegratedBiomass_C": 2,
+        "Build_StorageIntegrated_C": 1,
+        "Build_HubTerminal_C": 1,
+        "Build_WorkBenchIntegrated_C": 1,
+        "Build_Mam_C": 3,
+        "Build_WorkBench_C": 4,
+        "Build_Workshop_C": 2,
+        "Build_SpaceElevator_C": 1,
+        "Build_ResourceSinkShop_C": 1,
+        "Build_StandaloneWidgetSign_Small_C": 6,
+        "Build_SignPole_Small_C": 18,
+        "Build_StandaloneWidgetSign_SmallWide_C": 6,
+        "Build_StandaloneWidgetSign_SmallVeryWide_C": 6,
+        "Build_StandaloneWidgetSign_Medium_C": 9,
+        "Build_SignPole_Medium_C": 13,
+        "Build_StandaloneWidgetSign_Square_Small_C": 4,
+        "Build_StandaloneWidgetSign_Portrait_C": 5,
+        "Build_SignPole_Portrait_C": 5,
+        "Build_TrainDockingStation_C": 7,
+        "Build_RailroadTrackIntegrated_C": 9,
+        "Build_TrainStation_C": 2,
+        "Build_RailroadTrack_C": 7,
+        "Build_RailroadSwitchControl_C": 1,
+        "Build_FoundationPassthrough_Pipe_C": 2,
+        "Build_PipelineMK2_C": 1,
+        "Build_PipelineFlowIndicator_C": 1,
+        "Build_PowerPoleMk1_C": 14,
+        "Build_PowerLine_C": 15,
+        "Build_StorageContainerMk1_C": 4,
+        "Build_StorageHazard_C": 16,
+        "Build_ConveyorBeltMk1_C": 4,
+        "Build_ConveyorPole_C": 7,
+        "Build_ConveyorBeltMk3_C": 2
+      }
+    },
+    {
+      "id": "4b-stable-ids",
+      "status": "found",
+      "paths": [
+        "SaveEntity.instanceName"
+      ],
+      "example": "Persistent_Level:PersistentLevel.Build_TradingPost_C_2147467118"
+    },
+    {
+      "id": "4c-connections",
+      "status": "found",
+      "paths": [
+        "properties.mConnectedComponent",
+        "ConveyorAny0",
+        "ConveyorAny1",
+        "Input0",
+        "Output0"
+      ],
+      "counts": {
+        "connectionObjects": 35,
+        "withMConnected": 10
+      }
+    },
+    {
+      "id": "4d-lightweight",
+      "status": "found",
+      "paths": [
+        "typePath *LightweightBuildableSubsystem*",
+        "specialProperties"
+      ],
+      "example": {
+        "typePath": "/Script/FactoryGame.FGLightweightBuildableSubsystem",
+        "instanceName": "Persistent_Level:PersistentLevel.LightweightBuildableSubsystem",
+        "specialKeys": [
+          "type",
+          "buildables",
+          "currentLightweightVersion"
+        ]
+      },
+      "counts": {
+        "subsystemObjects": 1
+      }
+    },
+    {
+      "id": "4e-trains",
+      "status": "partial",
+      "paths": [
+        "properties.mTimeSinceLastLoadTransferUpdate",
+        "properties.mTimeSinceLastUnloadTransferUpdate",
+        "properties.mTimeSinceStartStopProducing"
+      ],
+      "example": {
+        "typePath": "/Game/FactoryGame/-Shared/Blueprint/BP_RailroadSubsystem.BP_RailroadSubsystem_C",
+        "sampleProps": [
+          "mTrackGraphs",
+          "mTrainStationIdentifiers"
+        ]
+      },
+      "counts": {
+        "trainRelated": 79
+      }
+    },
+    {
+      "id": "4f-drones-trucks",
+      "status": "absent_from_sample",
+      "paths": [
+        "properties.mAssignedVehicle",
+        "properties.mTargetStation",
+        "properties.mQueue"
+      ],
+      "counts": {
+        "vehicleRelated": 0
+      }
+    },
+    {
+      "id": "4g-resource-nodes",
+      "status": "partial",
+      "paths": [
+        "properties.mExtractableResource",
+        "properties.mResourceNode",
+        "properties.mPurity"
+      ],
+      "counts": {
+        "extractors": 1
+      }
+    },
+    {
+      "id": "4h-map-markers",
+      "status": "found",
+      "paths": [
+        "typePath *MapMarker*",
+        "properties.mMarkerTitle",
+        "properties.mLocation"
+      ],
+      "example": {
+        "typePath": "/Game/FactoryGame/Schematics/Progression/BP_SchematicManager.BP_SchematicManager_C",
+        "instanceName": "Persistent_Level:PersistentLevel.SchematicManager",
+        "props": [
+          "mPurchasedSchematics",
+          "mShipLandTimeStampSave"
+        ]
+      },
+      "counts": {
+        "markers": 3
+      }
+    },
+    {
+      "id": "4i-reference-join",
+      "status": "found",
+      "paths": [
+        "SaveEntity.typePath",
+        "properties.mCurrentRecipe.value.pathName"
+      ],
+      "example": {
+        "shortNameCount": 125,
+        "sample": [
+          "BP_BerryBush_C",
+          "BP_BlueprintSusbystem_C",
+          "BP_BuildGun_C",
+          "BP_BuildableSubsystem_C",
+          "BP_CircuitSubsystem_C",
+          "BP_CrashSiteDebris_C",
+          "BP_CreatureSpawner_C",
+          "BP_Crystal_C"
+        ]
+      }
+    }
+  ],
+  "example": {
+    "4b-stable-ids": "Persistent_Level:PersistentLevel.Build_TradingPost_C_2147467118",
+    "4d-lightweight": {
+      "typePath": "/Script/FactoryGame.FGLightweightBuildableSubsystem",
+      "instanceName": "Persistent_Level:PersistentLevel.LightweightBuildableSubsystem",
+      "specialKeys": [
+        "type",
+        "buildables",
+        "currentLightweightVersion"
+      ]
+    },
+    "4e-trains": {
+      "typePath": "/Game/FactoryGame/-Shared/Blueprint/BP_RailroadSubsystem.BP_RailroadSubsystem_C",
+      "sampleProps": [
+        "mTrackGraphs",
+        "mTrainStationIdentifiers"
+      ]
+    },
+    "4h-map-markers": {
+      "typePath": "/Game/FactoryGame/Schematics/Progression/BP_SchematicManager.BP_SchematicManager_C",
+      "instanceName": "Persistent_Level:PersistentLevel.SchematicManager",
+      "props": [
+        "mPurchasedSchematics",
+        "mShipLandTimeStampSave"
+      ]
+    },
+    "4i-reference-join": {
+      "shortNameCount": 125,
+      "sample": [
+        "BP_BerryBush_C",
+        "BP_BlueprintSusbystem_C",
+        "BP_BuildGun_C",
+        "BP_BuildableSubsystem_C",
+        "BP_CircuitSubsystem_C",
+        "BP_CrashSiteDebris_C",
+        "BP_CreatureSpawner_C",
+        "BP_Crystal_C"
+      ]
+    }
+  }
+}

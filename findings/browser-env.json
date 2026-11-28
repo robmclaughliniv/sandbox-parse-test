@@ -1,0 +1,10 @@
+{
+  "chrome": "Chrome/158.0.8127.37",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "performanceMemory": {
+    "usedMb": 1.137537956237793,
+    "limitMb": 4192
+  },
+  "heapProfiler": null,
+  "measuredAt": "2026-11-28T04:13:41.421Z"
+}

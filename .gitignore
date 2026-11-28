@@ -1,0 +1,6 @@
+node_modules/
+dist/
+fixtures/
+*.sav
+.DS_Store
+.chrome-spike-*/
