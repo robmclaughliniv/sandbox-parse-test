@@ -1,0 +1,10 @@
+{
+  "subsystemFound": true,
+  "instanceCount": 970,
+  "positionPath": "specialProperties.buildables[].instances[].transform.translation",
+  "examplePosition": {
+    "x": -41600,
+    "y": -94400,
+    "z": 400
+  }
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "fileName": "rob-Ceeda-Pak_Large.sav",
+    "mapManagerPath": "FGMapManager.properties.mMapMarkers",
+    "markerCount": 29,
+    "examples": [
+      {
+        "name": "Crash",
+        "position": {
+          "x": 104383.40625,
+          "y": -94017,
+          "z": 12654.02893457259
+        },
+        "icon": 652,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      },
+      {
+        "name": "Sulfur impure",
+        "position": {
+          "x": 128768.875,
+          "y": -75702.84375,
+          "z": 3635.2987396483077
+        },
+        "icon": 660,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      },
+      {
+        "name": "Crate",
+        "position": {
+          "x": 164203.53125,
+          "y": -98833.859375,
+          "z": 449.1505181712564
+        },
+        "icon": 653,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      },
+      {
+        "name": "Rock",
+        "position": {
+          "x": 188609.015625,
+          "y": -247518.5625,
+          "z": 23293.036566572147
+        },
+        "icon": 660,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      },
+      {
+        "name": "Crash",
+        "position": {
+          "x": 186896.546875,
+          "y": -233648.9375,
+          "z": 23184.14310737443
+        },
+        "icon": 652,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "fileName": "rob-L33 Andarr_Small.sav",
+    "mapManagerPath": "FGMapManager.properties.mMapMarkers",
+    "markerCount": 7,
+    "examples": [
+      {
+        "name": "Crate",
+        "position": {
+          "x": -56033.53515625,
+          "y": -130702.953125,
+          "z": 7360.018496094155
+        },
+        "icon": 653,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      },
+      {
+        "name": "Sulfure (Normal)",
+        "position": {
+          "x": -102850.921875,
+          "y": -139763.390625,
+          "z": -1574.0365771950455
+        },
+        "icon": 657,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      },
+      {
+        "name": "Limestone (Pure)",
+        "position": {
+          "x": -108201.9453125,
+          "y": -129634.8515625,
+          "z": -1500.007074400317
+        },
+        "icon": 660,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      },
+      {
+        "name": "S.A.M. (Pure)",
+        "position": {
+          "x": -112340.46875,
+          "y": -135275.78125,
+          "z": 1971.990559379803
+        },
+        "icon": 660,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      },
+      {
+        "name": "Copper Base",
+        "position": {
+          "x": -99188.1484375,
+          "y": -140809.125,
+          "z": -1662.1790950391442
+        },
+        "icon": 350,
+        "iconPath": "properties.mMapMarkers.values[].properties.IconID",
+        "namePath": "properties.mMapMarkers.values[].properties.Name",
+        "locationPath": "properties.mMapMarkers.values[].properties.Location"
+      }
+    ],
+    "status": "found"
+  }
+]

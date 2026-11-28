@@ -334,3 +334,14 @@ export function excerptForProbe(probes: ProbeResult[]): Record<string, unknown> 
   }
   return out;
 }
+
+export {
+  analyzeBeltGraph,
+  analyzeLightweight,
+  analyzeMapMarkers,
+  analyzeStableIdsPair,
+  analyzeTrailingData,
+  analyzeTransport,
+  runRound2Analysis,
+  triageRow,
+} from "./round2";

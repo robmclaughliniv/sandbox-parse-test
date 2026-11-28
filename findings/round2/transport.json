@@ -1,0 +1,310 @@
+{
+  "primaryFile": "rob-L33 Andarr_Small.sav",
+  "trainTimetableStops": {
+    "status": "absent_from_sample",
+    "path": "properties.TimeTable → properties.mStops"
+  },
+  "freightPlatformLoadMode": {
+    "status": "absent_from_sample",
+    "path": "properties.mIsInLoadMode"
+  },
+  "perStopItemRules": {
+    "status": "absent_from_sample"
+  },
+  "dronePortDestination": {
+    "status": "absent_from_sample",
+    "path": "properties.mPairedStation"
+  },
+  "truckStation": {
+    "status": "absent_from_sample"
+  },
+  "fluidTrucks": {
+    "status": "absent_from_sample"
+  },
+  "saveVersion52Note": {
+    "file": "rob-Ceeda-Pak_Large.sav",
+    "trainTimetableStops": {
+      "path": "BP_Train_C.properties.TimeTable → FGRailroadTimeTable.properties.mStops",
+      "stopCount": 2,
+      "exampleStop": {
+        "type": "TimeTableStop",
+        "properties": {
+          "Station": {
+            "type": "ObjectProperty",
+            "name": "Station",
+            "propertyTagType": {
+              "name": "ObjectProperty",
+              "children": []
+            },
+            "value": {
+              "levelName": "Persistent_Level",
+              "pathName": "Persistent_Level:PersistentLevel.FGTrainStationIdentifier_2146963734"
+            }
+          },
+          "DockingRuleSet": {
+            "type": "StructProperty",
+            "name": "DockingRuleSet",
+            "propertyTagType": {
+              "name": "StructProperty",
+              "children": [
+                {
+                  "name": "TrainDockingRuleSet",
+                  "children": []
+                }
+              ]
+            },
+            "value": {
+              "type": "TrainDockingRuleSet",
+              "properties": {
+                "DockingDefinition": {
+                  "type": "EnumProperty",
+                  "name": "DockingDefinition",
+                  "propertyTagType": {
+                    "name": "EnumProperty",
+                    "children": []
+                  },
+                  "value": {
+                    "name": "ETrainDockingDefinition",
+                    "value": "ETrainDockingDefinition::TDD_LoadUnloadOnce"
+                  }
+                },
+                "DockForDuration": {
+                  "type": "FloatProperty",
+                  "name": "DockForDuration",
+                  "propertyTagType": {
+                    "name": "FloatProperty",
+                    "children": []
+                  },
+                  "value": 15
+                },
+                "IsDurationAndRule": {
+                  "type": "BoolProperty",
+                  "name": "IsDurationAndRule",
+                  "propertyTagType": {
+                    "name": "BoolProperty",
+                    "children": []
+                  },
+                  "value": false
+                },
+                "IgnoreFullLoadUnloadIfTransferBlockedByFilters": {
+                  "type": "BoolProperty",
+                  "name": "IgnoreFullLoadUnloadIfTransferBlockedByFilters",
+                  "propertyTagType": {
+                    "name": "BoolProperty",
+                    "children": []
+                  },
+                  "value": false
+                },
+                "LoadFilterDescriptors": {
+                  "type": "ArrayProperty",
+                  "name": "LoadFilterDescriptors",
+                  "propertyTagType": {
+                    "name": "ArrayProperty",
+                    "children": [
+                      {
+                        "name": "ObjectProperty",
+                        "children": []
+                      }
+                    ]
+                  },
+                  "values": []
+                },
+                "UnloadFilterDescriptors": {
+                  "type": "ArrayProperty",
+                  "name": "UnloadFilterDescriptors",
+                  "propertyTagType": {
+                    "name": "ArrayProperty",
+                    "children": [
+                      {
+                        "name": "ObjectProperty",
+                        "children": []
+                      }
+                    ]
+                  },
+                  "values": []
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "freightPlatformLoadMode": {
+      "path": "properties.mIsInLoadMode",
+      "example": {
+        "type": "BoolProperty",
+        "name": "mIsInLoadMode",
+        "propertyTagType": {
+          "name": "BoolProperty",
+          "children": []
+        },
+        "value": false
+      },
+      "instance": "Persistent_Level:PersistentLevel.Build_TrainDockingStation_C_2146973487"
+    },
+    "perStopRules": {
+      "path": "mStops[].properties.DockingRuleSet",
+      "example": {
+        "type": "StructProperty",
+        "name": "DockingRuleSet",
+        "propertyTagType": {
+          "name": "StructProperty",
+          "children": [
+            {
+              "name": "TrainDockingRuleSet",
+              "children": []
+            }
+          ]
+        },
+        "value": {
+          "type": "TrainDockingRuleSet",
+          "properties": {
+            "DockingDefinition": {
+              "type": "EnumProperty",
+              "name": "DockingDefinition",
+              "propertyTagType": {
+                "name": "EnumProperty",
+                "children": []
+              },
+              "value": {
+                "name": "ETrainDockingDefinition",
+                "value": "ETrainDockingDefinition::TDD_LoadUnloadOnce"
+              }
+            },
+            "DockForDuration": {
+              "type": "FloatProperty",
+              "name": "DockForDuration",
+              "propertyTagType": {
+                "name": "FloatProperty",
+                "children": []
+              },
+              "value": 15
+            },
+            "IsDurationAndRule": {
+              "type": "BoolProperty",
+              "name": "IsDurationAndRule",
+              "propertyTagType": {
+                "name": "BoolProperty",
+                "children": []
+              },
+              "value": false
+            },
+            "IgnoreFullLoadUnloadIfTransferBlockedByFilters": {
+              "type": "BoolProperty",
+              "name": "IgnoreFullLoadUnloadIfTransferBlockedByFilters",
+              "propertyTagType": {
+                "name": "BoolProperty",
+                "children": []
+              },
+              "value": false
+            },
+            "LoadFilterDescriptors": {
+              "type": "ArrayProperty",
+              "name": "LoadFilterDescriptors",
+              "propertyTagType": {
+                "name": "ArrayProperty",
+                "children": [
+                  {
+                    "name": "ObjectProperty",
+                    "children": []
+                  }
+                ]
+              },
+              "values": []
+            },
+            "UnloadFilterDescriptors": {
+              "type": "ArrayProperty",
+              "name": "UnloadFilterDescriptors",
+              "propertyTagType": {
+                "name": "ArrayProperty",
+                "children": [
+                  {
+                    "name": "ObjectProperty",
+                    "children": []
+                  }
+                ]
+              },
+              "values": []
+            }
+          }
+        }
+      }
+    },
+    "dronePaired": {
+      "path": "FGDroneStationInfo.properties.mPairedStation",
+      "example": {
+        "type": "ObjectProperty",
+        "name": "mPairedStation",
+        "propertyTagType": {
+          "name": "ObjectProperty",
+          "children": []
+        },
+        "value": {
+          "levelName": "Persistent_Level",
+          "pathName": "Persistent_Level:PersistentLevel.FGDroneStationInfo_2147274842"
+        }
+      }
+    },
+    "truckStation": {
+      "path": "properties.mDockingVehicleStatistics",
+      "example": {
+        "type": "MapProperty",
+        "name": "mDockingVehicleStatistics",
+        "propertyTagType": {
+          "name": "MapProperty",
+          "children": [
+            {
+              "name": "ObjectProperty",
+              "children": []
+            },
+            {
+              "name": "StructProperty",
+              "children": []
+            }
+          ]
+        },
+        "numElementsToRemove": 0,
+        "values": [
+          [
+            {
+              "levelName": "Persistent_Level",
+              "pathName": "Persistent_Level:PersistentLevel.BP_Truck_C_2147362145"
+            },
+            {
+              "type": "StructProperty",
+              "properties": {
+                "mTimeSinceLastDocking": {
+                  "type": "FloatProperty",
+                  "name": "mTimeSinceLastDocking",
+                  "propertyTagType": {
+                    "name": "FloatProperty",
+                    "children": []
+                  },
+                  "value": 110.55091094970703
+                },
+                "mWeightedAverageTimeBetweenDocks": {
+                  "type": "FloatProperty",
+                  "name": "mWeightedAverageTimeBetweenDocks",
+                  "propertyTagType": {
+                    "name": "FloatProperty",
+                    "children": []
+                  },
+                  "value": 175.79360961914062
+                },
+                "mWeightedAverageItemsTransferred": {
+                  "type": "FloatProperty",
+                  "name": "mWeightedAverageItemsTransferred",
+                  "propertyTagType": {
+                    "name": "FloatProperty",
+                    "children": []
+                  },
+                  "value": 1000.006103515625
+                }
+              }
+            }
+          ]
+        ]
+      }
+    }
+  }
+}

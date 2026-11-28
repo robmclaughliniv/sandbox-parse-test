@@ -1,0 +1,87 @@
+{
+  "trailingObjectCount": 1678,
+  "top30ByShortClass": [
+    {
+      "type": "FGFactoryConnectionComponent",
+      "count": 876
+    },
+    {
+      "type": "FGInventoryComponent",
+      "count": 338
+    },
+    {
+      "type": "FGPowerConnectionComponent",
+      "count": 164
+    },
+    {
+      "type": "FGPowerInfoComponent",
+      "count": 130
+    },
+    {
+      "type": "FGFactoryLegsComponent",
+      "count": 88
+    },
+    {
+      "type": "FGPipeConnectionComponent",
+      "count": 60
+    },
+    {
+      "type": "FGPipeConnectionFactory",
+      "count": 7
+    },
+    {
+      "type": "FGHealthComponent",
+      "count": 6
+    },
+    {
+      "type": "FGInventoryComponentEquipment",
+      "count": 5
+    },
+    {
+      "type": "BP_PlayerState_C",
+      "count": 1
+    },
+    {
+      "type": "FGShoppingListComponent",
+      "count": 1
+    },
+    {
+      "type": "FGInventoryComponentTrash",
+      "count": 1
+    },
+    {
+      "type": "FGVehicleAutopilotComponent",
+      "count": 1
+    }
+  ],
+  "buildableActorTrailingCount": 0,
+  "categoryProductionAffected": {
+    "production_machines": false,
+    "extractors": false,
+    "generators": false,
+    "belts": false,
+    "lifts": false,
+    "splitters": false,
+    "mergers": false,
+    "pipes": false,
+    "stations": false,
+    "platforms": false,
+    "vehicles": false
+  },
+  "categoryNotes": {
+    "production_machines": "actors clean; some child components may have trailingData (see top30)",
+    "extractors": "actors clean; some child components may have trailingData (see top30)",
+    "generators": "actors clean; some child components may have trailingData (see top30)",
+    "belts": "actors clean; some child components may have trailingData (see top30)",
+    "lifts": "no instances in save",
+    "splitters": "no instances in save",
+    "mergers": "actors clean; some child components may have trailingData (see top30)",
+    "pipes": "actors clean; some child components may have trailingData (see top30)",
+    "stations": "no instances in save",
+    "platforms": "no instances in save",
+    "vehicles": "no instances in save"
+  },
+  "connectionComponentsPartial": 876,
+  "connectionComponentsMissingMConnected": 148,
+  "explicitAnswer": "Placed machine/extractor/generator/belt/lift/splitter/merger/pipe/station/platform/vehicle actors have zero trailingData on both Rob saves; partial rows are overwhelmingly child components (FGFactoryConnectionComponent, inventories, power). Missing mConnectedComponent on ~148/876 partial connection components on L33."
+}

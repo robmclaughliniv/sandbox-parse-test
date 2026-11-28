@@ -85,13 +85,13 @@ function runInWorker(
   fileName: string,
   buffer: ArrayBuffer,
   runProbes: boolean,
-): Promise<{ metrics: ParseMetrics; classNamesFull?: string[] }> {
+): Promise<{ metrics: ParseMetrics; classNamesFull?: string[]; pagePeakHeapMb?: number }> {
   return new Promise((resolve, reject) => {
     const worker = new SavWorker();
-    let peak = 0;
+    let pagePeak = 0;
     const heapPoll = window.setInterval(() => {
       if (performance.memory) {
-        peak = Math.max(peak, performance.memory.usedJSHeapSize);
+        pagePeak = Math.max(pagePeak, performance.memory.usedJSHeapSize);
       }
     }, 100);
 
@@ -106,11 +106,9 @@ function runInWorker(
       if (msg.kind === "metrics") {
         clearInterval(heapPoll);
         const metrics = { ...msg.metrics };
-        if (peak > 0) {
-          metrics.peakHeapMb = peak / 1024 / 1024;
-        }
+        const pagePeakHeapMb = pagePeak > 0 ? pagePeak / 1024 / 1024 : undefined;
         worker.terminate();
-        resolve({ metrics, classNamesFull: msg.classNamesFull });
+        resolve({ metrics, classNamesFull: msg.classNamesFull, pagePeakHeapMb });
       }
     };
 
@@ -271,37 +269,55 @@ declare global {
 }
 
 async function benchmark269InBrowser(runs = 3) {
-  const buf = await loadFixture("269.sav");
+  return benchmarkFile("269.sav", runs);
+}
+
+async function benchmarkFile(fileName: string, runs = 3) {
+  const buf = await loadFixture(fileName);
   const parseTimes: number[] = [];
-  const peaks: number[] = [];
+  const workerPeaks: number[] = [];
+  const pagePeaks: number[] = [];
+  let lastMetrics: ParseMetrics | undefined;
+
   for (let i = 0; i < runs; i++) {
-    let peak = 0;
-    const heapPoll = window.setInterval(() => {
-      if (performance.memory) {
-        peak = Math.max(peak, performance.memory.usedJSHeapSize);
-      }
-    }, 50);
-    const { metrics } = await runInWorker(`269-browser-${i}.sav`, buf.slice(0), false);
-    clearInterval(heapPoll);
+    const { metrics, pagePeakHeapMb } = await runInWorker(
+      `${fileName} run ${i + 1}`,
+      buf.slice(0),
+      false,
+    );
     parseTimes.push(metrics.parseMs);
-    const workerPeak = metrics.peakHeapMb ?? 0;
-    const mainPeak = peak > 0 ? peak / 1024 / 1024 : 0;
-    peaks.push(Math.max(workerPeak, mainPeak));
+    if (metrics.peakHeapMb != null) {
+      workerPeaks.push(metrics.peakHeapMb);
+    }
+    if (pagePeakHeapMb != null) {
+      pagePeaks.push(pagePeakHeapMb);
+    }
+    lastMetrics = metrics;
   }
-  const med = median(parseTimes);
-  return { parseTimes, medianParseMs: med, maxPeakHeapMb: peaks.length ? Math.max(...peaks) : null };
+
+  return {
+    fileName,
+    parseTimes,
+    medianParseMs: median(parseTimes),
+    maxWorkerPeakHeapMb: workerPeaks.length ? Math.max(...workerPeaks) : null,
+    maxPagePeakHeapMb: pagePeaks.length ? Math.max(...pagePeaks) : null,
+    objectCount: lastMetrics?.objectCount,
+    rawBytesCount: lastMetrics?.warnings.rawBytesCount,
+    trailingDataCount: lastMetrics?.warnings.trailingDataCount,
+  };
 }
 
 declare global {
   interface Window {
     __spike?: {
       benchmark269: typeof benchmark269InBrowser;
+      benchmarkFile: typeof benchmarkFile;
       runSuite: typeof runSuite;
     };
   }
 }
 
-window.__spike = { benchmark269: benchmark269InBrowser, runSuite };
+window.__spike = { benchmark269: benchmark269InBrowser, benchmarkFile, runSuite };
 
 renderEnv();
 renderResults();

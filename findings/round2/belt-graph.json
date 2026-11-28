@@ -1,0 +1,38 @@
+{
+  "startMachine": "Persistent_Level:PersistentLevel.Build_ConstructorMk1_C_2147390204",
+  "hops": [
+    "Build_ConstructorMk1_C + Build_ConstructorMk1_C_2147390204",
+    "Build_ConveyorBeltMk1_C + Build_ConveyorBeltMk1_C_2147312146",
+    "Build_ConveyorAttachmentMerger_C + Build_ConveyorAttachmentMerger_C_2147314091",
+    "Build_ConveyorBeltMk2_C + Build_ConveyorBeltMk2_C_2147182636",
+    "Build_ConveyorAttachmentSplitter_C + Build_ConveyorAttachmentSplitter_C_2147379450",
+    "Build_ConveyorBeltMk2_C + Build_ConveyorBeltMk2_C_2147420642",
+    "Build_ConveyorBeltMk2_C + Build_ConveyorBeltMk2_C_2147419867",
+    "Build_ConveyorAttachmentSplitter_C + Build_ConveyorAttachmentSplitter_C_2147051614",
+    "Build_ConveyorBeltMk1_C + Build_ConveyorBeltMk1_C_2147049858",
+    "Build_ConveyorAttachmentSplitter_C + Build_ConveyorAttachmentSplitter_C_2147050897",
+    "Build_ConveyorBeltMk1_C + Build_ConveyorBeltMk1_C_2147049349",
+    "Build_AssemblerMk1_C + Build_AssemblerMk1_C_2147091062"
+  ],
+  "directionReadable": false,
+  "directionNote": "mDirection not present on FGFactoryConnectionComponent samples; infer from port names (Output* → Input*/ConveyorAny*)",
+  "conveyorChainActorCount": 176,
+  "individualBeltActorCount": 188,
+  "chainsCoexistWithBeltActors": true,
+  "chainSpecialPropertiesSample": {
+    "path": "specialProperties (ConveyorChainActorSpecialProperties)",
+    "firstBelt": {
+      "levelName": "Persistent_Level",
+      "pathName": "Persistent_Level:PersistentLevel.Build_ConveyorBeltMk1_C_2147065458"
+    },
+    "lastBelt": {
+      "levelName": "Persistent_Level",
+      "pathName": "Persistent_Level:PersistentLevel.Build_ConveyorBeltMk1_C_2147065458"
+    },
+    "beltsInChainCount": 1,
+    "firstBeltRef": {
+      "levelName": "Persistent_Level",
+      "pathName": "Persistent_Level:PersistentLevel.Build_ConveyorBeltMk1_C_2147065458"
+    }
+  }
+}

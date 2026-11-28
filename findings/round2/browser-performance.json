@@ -1,0 +1,42 @@
+{
+  "chrome": "Chrome/158.0.8127.37",
+  "measuredAt": "2026-11-28T19:52:22.596Z",
+  "environment": "browser-worker-cdk",
+  "port": 5178,
+  "results": [
+    {
+      "fileName": "rob-Ceeda-Pak_Large.sav",
+      "parseTimes": [
+        4950.70000000298,
+        4226.70000000298,
+        4752.79999999702
+      ],
+      "medianParseMs": 4752.79999999702,
+      "maxWorkerPeakHeapMb": null,
+      "maxPagePeakHeapMb": 41.329283714294434,
+      "objectCount": 169483,
+      "rawBytesCount": 0,
+      "trailingDataCount": 100679,
+      "cdpMaxWorkerHeapMb": null,
+      "workerSamplePeakMb": null,
+      "pageSamplePeakMb": 41.329283714294434
+    },
+    {
+      "fileName": "rob-L33 Andarr_Small.sav",
+      "parseTimes": [
+        114,
+        110.89999999850988,
+        117.10000000149012
+      ],
+      "medianParseMs": 114,
+      "maxWorkerPeakHeapMb": null,
+      "maxPagePeakHeapMb": 32.94928741455078,
+      "objectCount": 5092,
+      "rawBytesCount": 0,
+      "trailingDataCount": 1678,
+      "cdpMaxWorkerHeapMb": null,
+      "workerSamplePeakMb": null,
+      "pageSamplePeakMb": 32.94928741455078
+    }
+  ]
+}
